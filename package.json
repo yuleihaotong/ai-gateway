@@ -2,7 +2,7 @@
   "name": "ai-routing-gateway",
   "version": "0.1.0",
   "description": "AI 模型动态路由网关：主备模型无缝切换 + 协议/流式适配 + 配置热重载",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "yuleihaotong",
   "homepage": "https://github.com/yuleihaotong/ai-gateway#readme",
   "repository": {
